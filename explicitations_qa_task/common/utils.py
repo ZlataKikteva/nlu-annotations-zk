@@ -130,10 +130,10 @@ def print_annotation_schema(subtask: str, index: int) -> tuple:
     )
     selected = [choice] if choice else []
 
-    #text_input = st.text_input(key=f"{subtask}_{index}_text", label="Comments (optional)",
-                               # max_chars=200, value=value_textinput) # this is for the comment field, skipping it for now
+    text_input = st.text_input(key=f"{subtask}_{index}_text", label="Comments (optional)",
+                               max_chars=200, value=value_textinput) # this is for the comment field, skipping it for now
 
-    text_input = ""  # skipping the comment field for now
+    #text_input = ""  # skipping the comment field for now
 
     # only show the next button once an option is selected
     if not selected:
